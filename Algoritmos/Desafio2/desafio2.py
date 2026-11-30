@@ -6,6 +6,12 @@ Aplicação de interface textual que gerencia estudantes, notas, médias,
 situações acadêmicas, matrizes de notas, estatísticas, ranking,
 busca recursiva, soma recursiva de médias e relatório consolidado.
 Os dados permanecem exclusivamente em memória.
+
+Professor: Andre Olimpio
+Aluno: Eduardo Iwao Garcia Reis Kunihiro
+Turma: 2UNB
+30/11/2026
+
 """
 
 import os
